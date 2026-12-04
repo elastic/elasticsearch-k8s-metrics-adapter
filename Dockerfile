@@ -1,4 +1,4 @@
-FROM docker.elastic.co/wolfi/go:v1.27.4-r0@sha256:80212f79f3aac45df7a7b80845e2bbaaf1ddfca1c93e843da837130848a0df61 as builder
+FROM docker.elastic.co/wolfi/go:v1.27.4-r0@sha256:ca36f8ee2fd6fa39ef7ec6be9c7930a02f3093f06189bb31b24d0c3d352b77ea as builder
 
 ARG VERSION
 ARG SOURCE_COMMIT
