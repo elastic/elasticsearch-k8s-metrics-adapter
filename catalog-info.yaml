@@ -110,6 +110,8 @@ spec:
       provider_settings:
         trigger_mode: none
       teams:
+        ecp-services:
+          access_level: MANAGE_BUILD_AND_READ
         serverless-applications:
           access_level: MANAGE_BUILD_AND_READ
         cloud-tooling:
