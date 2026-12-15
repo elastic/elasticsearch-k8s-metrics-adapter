@@ -77,12 +77,6 @@ spec:
           access_level: MANAGE_BUILD_AND_READ
         everyone:
           access_level: READ_ONLY
-        serverless-applications:
-          access_level: BUILD_AND_READ
-        cloud-tooling:
-          access_level: MANAGE_BUILD_AND_READ
-        serverless-core:
-          access_level: BUILD_AND_READ
 # Quality gates pipeline
 ---
 apiVersion: backstage.io/v1alpha1
@@ -112,11 +106,5 @@ spec:
       teams:
         ecp-services:
           access_level: MANAGE_BUILD_AND_READ
-        serverless-applications:
-          access_level: MANAGE_BUILD_AND_READ
-        cloud-tooling:
-          access_level: MANAGE_BUILD_AND_READ
         everyone:
           access_level: READ_ONLY
-        serverless-core:
-          access_level: BUILD_AND_READ
